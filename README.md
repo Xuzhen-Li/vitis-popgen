@@ -8,6 +8,14 @@ This repository is a methods catalogue for *Vitis* population structure, gene fl
 
 It contains no unpublished genotypes, private coordinates, or sample-level matrices.
 
+![An old vine of the rare wild grape (Vitis vinifera subsp. sylvestris) in the Ketscher Rheininsel nature reserve, Germany.](figures/verified_20261224/P_vitis_sylvestris_wild_grape_cc0.jpg)
+
+*An old vine of the rare wild grape (Vitis vinifera subsp. sylvestris) in the Ketscher Rheininsel nature reserve, Germany.* Photo: AnRo0002, 2014. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A20140606Vitis_vinifera_subsp._sylvestris05.jpg). Licence: CC0; reproduced unchanged.
+
+![Ripe dark blue fruit clusters and leaves of the Amur grape (Vitis amurensis).](figures/verified_20261224/P_vitis_amurensis_ripe_grapes.jpg)
+
+*Ripe dark blue fruit clusters and leaves of the Amur grape (Vitis amurensis).* Photo: Steffen Bauer SaatPilot. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AVitis_amurensis_%28Amur_grape%29%2C_ripe_dark_blue_grapes_%28SaatPilot%29.jpg). Licence: CC BY 4.0; reproduced unchanged.
+
 ## Out of scope
 
 - The 167K FASTQ-to-ancestry product: [grapeancestry](https://github.com/Xuzhen-Li/grapeancestry)
@@ -50,6 +58,10 @@ This page lists 183 entries (147 tools; the rest are workflows, protocols, paper
 <!-- PROSE:SECTION:P01 -->
 Calling, QC, identity, phasing, and imputation for modern public resequencing data. Detect clones and duplicates before downstream analyses, and handle first-degree relatives separately (see the workflow).
 <!-- /PROSE:SECTION:P01 -->
+
+![Workflows compared for variant calling from grapevine resequencing data.](figures/verified_20261224/G15_M002_grape_variant_calling_workflows_PMC7467000_fig1.jpg)
+
+*Workflows compared for variant calling from grapevine resequencing data.* Kim MS, Hur YY, Kim JH, Jeong SC (2020). *G3: Genes, Genomes, Genetics* 10, Fig. 1. [doi:10.1534/g3.120.401521](https://doi.org/10.1534/g3.120.401521) (PMC7467000). Licence: CC BY 4.0; reproduced unchanged.
 
 **Clusters:**
 - *Joint genotyping (alternatives)*: GLnexus.
@@ -123,6 +135,14 @@ Calling, QC, identity, phasing, and imputation for modern public resequencing da
 Global ancestry, PCA, local ancestry, and spatial structure. Retain one sample per clone or duplicate group; handle first-degree relatives in an analysis-specific way (using an unrelated subset plus projection, or a sensitivity analysis) rather than dropping them as identical genotypes.
 <!-- /PROSE:SECTION:P02 -->
 
+![ADMIXTURE bar plot of group assignment for 341 grapevine genotypes at K = 9.](figures/verified_20261224/germplasm2023_fig6_admixture_barplot.png)
+
+*ADMIXTURE bar plot of group assignment for 341 grapevine genotypes at K = 9.* Kaya HB, Dilli Y, Oncu-Oner T et al. (2023). Exploring genetic diversity and population structure of a large grapevine (Vitis vinifera L.) germplasm collection in Türkiye. *Frontiers in Plant Science* 14, Fig. 6. [doi:10.3389/fpls.2023.1121811](https://doi.org/10.3389/fpls.2023.1121811). Licence: CC BY 4.0; reproduced unchanged.
+
+![Principal components (PC1, PC2, PC3) based on 272,962 genome-wide SNPs scored on 341 grapevine genotypes.](figures/verified_20261224/germplasm2023_fig8_pca.png)
+
+*Principal components (PC1, PC2, PC3) based on 272,962 genome-wide SNPs scored on 341 grapevine genotypes.* Kaya HB, Dilli Y, Oncu-Oner T et al. (2023). Exploring genetic diversity and population structure of a large grapevine (Vitis vinifera L.) germplasm collection in Türkiye. *Frontiers in Plant Science* 14, Fig. 8. [doi:10.3389/fpls.2023.1121811](https://doi.org/10.3389/fpls.2023.1121811). Licence: CC BY 4.0; reproduced unchanged.
+
 **Clusters:**
 - *Chromosome painting and local ancestry (in order)*: Loter, RFMix, fineSTRUCTURE / ChromoPainter.
 - *Global ancestry (alternatives)*: ADMIXTURE, fastSTRUCTURE, sNMF (LEA).
@@ -167,6 +187,10 @@ Global ancestry, PCA, local ancestry, and spatial structure. Retain one sample p
 Trees and networks built from LD-pruned SNPs or gene trees. Conflicting evolutionary histories belong on a network, not only a single tree. Plastid haplotypes can provide a maternal line of evidence (see grapevine-plastid), though resolution within *Vitis* is low.
 <!-- /PROSE:SECTION:P03 -->
 
+![Phylogenetic history, introgression signals and geographic correlates of gene flow among North American Vitis: SVDquartets phylogeny with BEAST2 node ages and pairwise D-statistics.](figures/verified_20261224/navitis2026_fig2_phylogeny_introgression.png)
+
+*Phylogenetic history, introgression signals and geographic correlates of gene flow among North American Vitis: SVDquartets phylogeny with BEAST2 node ages and pairwise D-statistics.* Wang Y, Fiscus CJ, Landis JB et al. (2026). The dynamics of introgression and parallel adaptation across North American Vitis species. *PNAS* 123, Fig. 2. [doi:10.1073/pnas.2607754123](https://doi.org/10.1073/pnas.2607754123). Licence: CC BY 4.0; reproduced unchanged.
+
 **Clusters:**
 - *Bayesian or dated trees (alternatives)*: BEAST 2.
 - *Fast trees (alternatives)*: FastTree.
@@ -206,6 +230,10 @@ Trees and networks built from LD-pruned SNPs or gene trees. Conflicting evolutio
 <!-- PROSE:SECTION:P04 -->
 ARG, SMC, SFS, and recent-Ne methods. Reduce clones and duplicates to one sample per group. First-degree relatives distort recent Ne and LD estimates and should be removed or modelled for those analyses. Hybrid-origin cultivars can generate false old Ne peaks in PSMC and MSMC. Convert results to years only with an explicit generation-time assumption (the interval between sexual generations). For ARG and SMC methods, set a cultivar's sample time to its sexual origin rather than its extraction year. Because that origin date is usually unknown, treat it as a parameter or evaluate it via sensitivity analysis rather than as a fixed constant. Somatic mutations accumulated during clonal propagation have minimal impact on SMC, but can appear as a few overly long tip branches on an ARG.
 <!-- /PROSE:SECTION:P04 -->
+
+![Demographic inference and detection of introgression in grapevine: FST and π, IBD within and between groups, best-fitting fastsimcoal model, fd distributions and GO enrichment.](figures/verified_20261224/introgression2023_fig2_demography_fst_pi.png)
+
+*Demographic inference and detection of introgression in grapevine: FST and π, IBD within and between groups, best-fitting fastsimcoal model, fd distributions and GO enrichment.* Xiao H, Liu Z, Wang N et al. (2023). Adaptive and maladaptive introgression in grapevine domestication. *PNAS* 120, Fig. 2. [doi:10.1073/pnas.2222041120](https://doi.org/10.1073/pnas.2222041120). Licence: CC BY 4.0; the figure cropped from the rendered article page, content unchanged.
 
 **Clusters:**
 - *ARG methods alternative to the tsinfer/tsdate pair (alternatives)*: Relate, SINGER.
@@ -254,6 +282,10 @@ ARG, SMC, SFS, and recent-Ne methods. Reduce clones and duplicates to one sample
 Window diversity, haplotype and CLR scans, and structure-aware outliers. Grape domestication often involves selecting a single seedling and propagating it clonally—a single sampling event rather than a classic multi-generation hard sweep—so hard-sweep signals may be weak, whereas soft sweeps or gene flow from *sylvestris* may be more common. Domestication bottlenecks and hybrid origins can produce false positives; therefore, use simulations matched to grapevine history as the null, as already noted for diploS/HIC. XP-CLR and FST outliers describe differentiation between wild and cultivated groups and do not by themselves demonstrate selection. Contrast groups after removing clones, and handle first-degree relatives as outlined in the workflow.
 <!-- /PROSE:SECTION:P05 -->
 
+![XP-CLR selection scan across the grapevine genome, shown as a Manhattan-style plot.](figures/verified_20261224/G14_M008_grape_xpclr_selection_scan_PMC7467000_fig5.jpg)
+
+*XP-CLR selection scan across the grapevine genome, shown as a Manhattan-style plot.* Kim MS, Hur YY, Kim JH, Jeong SC (2020). *G3: Genes, Genomes, Genetics* 10, Fig. 5. [doi:10.1534/g3.120.401521](https://doi.org/10.1534/g3.120.401521) (PMC7467000). Licence: CC BY 4.0; reproduced unchanged.
+
 **Clusters:**
 - *Diversity and differentiation windows (complementary)*: pixy, scikit-allel.
 - *Environment and structure-aware outliers (alternatives)*: BayPass, BayeScan, LFMM 2, OutFLANK, pcadapt.
@@ -293,6 +325,14 @@ Window diversity, haplotype and CLR scans, and structure-aware outliers. Grape d
 f-statistics, admixture graphs, and hybrid tests, complementary to TreeMix and local ancestry. A non-zero D-statistic can arise from ancestral population structure rather than gene flow alone. A negative f3 indicates admixture, whereas a non-negative f3 does not rule it out, as genetic drift in the target can mask the signal. Define groups by geography or use type before testing for admixture; do not define groups based on the mixture signal under test. When a pseudo-haploid ancient sample serves as the f3 target, the heterozygosity term requires separate handling.
 <!-- /PROSE:SECTION:P06 -->
 
+![Population genealogy behind the ABBA–BABA (D) statistic and an introgression event.](figures/verified_20261224/S12_dstat2015_fig1a_abba_baba_genealogy.png)
+
+*Population genealogy behind the ABBA–BABA (D) statistic and an introgression event.* Martin SH, Davey JW, Jiggins CD (2015). *Molecular Biology and Evolution* 32, Fig. 1A. [doi:10.1093/molbev/msu269](https://doi.org/10.1093/molbev/msu269) (PMC4271521). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Relationship among grapevine groups and their heterozygosity: (A) phylogenetic tree with admixture analysis (K = 6); (B) PCA; (C) heterozygosity within five groups; (D) forward simulations under different propagation types.](figures/verified_20261224/introgression2023_fig1_phylogeny_admixture.png)
+
+*Relationship among grapevine groups and their heterozygosity: (A) phylogenetic tree with admixture analysis (K = 6); (B) PCA; (C) heterozygosity within five groups; (D) forward simulations under different propagation types.* Xiao H, Liu Z, Wang N et al. (2023). Adaptive and maladaptive introgression in grapevine domestication. *PNAS* 120, Fig. 1. [doi:10.1073/pnas.2222041120](https://doi.org/10.1073/pnas.2222041120). Licence: CC BY 4.0; the figure cropped from the rendered article page, content unchanged.
+
 **Clusters:**
 - *Admixture date and painting (complementary)*: TreeMix.
 - *Hybrid detection (alternatives)*: HyDe.
@@ -328,6 +368,10 @@ f-statistics, admixture graphs, and hybrid tests, complementary to TreeMix and l
 Prefer a published grape linkage map interpolated onto the working reference. LD-based maps serve as ARG input only, not SHAPEIT5 input (AM26). Clonal propagation itself does not alter LD; instead, estimates are biased by duplicate samples, relatedness, inbreeding (where the effective recombination rate is approximately r(1 − F)), and population admixture. Polarisation with est-sfs is placed in section 10, as it is a prerequisite for genetic load, DFE, and ARG analyses rather than an LD method.
 <!-- /PROSE:SECTION:P07 -->
 
+![Linkage within families and the decay of linkage disequilibrium in populations over generations.](figures/verified_20261224/S16_commons_linkage_and_LD_decay.png)
+
+*Linkage within families and the decay of linkage disequilibrium in populations over generations.* William S. Bush and Jason H. Moore, from *PLOS Computational Biology* 2012, [doi:10.1371/journal.pcbi.1002822](https://doi.org/10.1371/journal.pcbi.1002822). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Linkage_and_Linkage_Disequilibrium.png). Licence: CC BY 3.0; reproduced unchanged.
+
 **Clusters:**
 - *LD decay and blocks (complementary)*: LDBlockShow, PopLDdecay.
 - *LD-based recombination maps (alternatives, ARG input only)*: LDhelmet, ReLERNN, pyrho.
@@ -347,6 +391,18 @@ Prefer a published grape linkage map interpolated onto the working reference. LD
 <!-- PROSE:SECTION:P08 -->
 Clonality is not merely a nuisance: a genotype remains frozen without segregation or recombination, somatic variants accumulate, and chimerism can be stratified across cell layers (L1/L2). ROH length retains its standard interpretation: long ROH reflect recent inbreeding or selfing (hermaphroditic cultivars can self, and PN40024 is an inbred line), whereas short ROH reflect older bottlenecks. Clonal propagation does not generate ROH. Identity checks inform every downstream section, and clones and first-degree relatives are not treated the same way.
 <!-- /PROSE:SECTION:P08 -->
+
+![Clonal lineages in grapevine: somatic changes accumulate over successive rounds of vegetative propagation and give rise to distinct clonal lineages.](figures/verified_20261224/S01_clonal2025_fig1_clonal_propagation_lineages.png)
+
+*Clonal lineages in grapevine: somatic changes accumulate over successive rounds of vegetative propagation and give rise to distinct clonal lineages.* Callipo P et al. (2025). *Theoretical and Applied Genetics*, Fig. 1. [doi:10.1007/s00122-025-04986-w](https://doi.org/10.1007/s00122-025-04986-w) (PMC12321930). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Clonal selection pipeline in grapevine: prospecting old vineyards, identification, sanitary testing, multi-year and multi-site evaluation, and registration.](figures/verified_20261224/S02_clonal2025_fig2_clonal_selection_pipeline.png)
+
+*Clonal selection pipeline in grapevine: prospecting old vineyards, identification, sanitary testing, multi-year and multi-site evaluation, and registration.* Callipo P et al. (2025). *Theoretical and Applied Genetics*, Fig. 2. [doi:10.1007/s00122-025-04986-w](https://doi.org/10.1007/s00122-025-04986-w) (PMC12321930). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Cell layers L1, L2 and L3 of the shoot apical meristem and a periclinal chimera, the basis for layer-specific somatic mutations in clonally propagated vines.](figures/verified_20261224/S07_chimera2013_fig1_periclinal_meristem_layers.png)
+
+*Cell layers L1, L2 and L3 of the shoot apical meristem and a periclinal chimera, the basis for layer-specific somatic mutations in clonally propagated vines.* Filippis I et al. (2013). *The Plant Journal*, Fig. 1. [doi:10.1111/tpj.12250](https://doi.org/10.1111/tpj.12250) (PMC4223383). Licence: CC BY (licence statement gives no version number); cropped from the published figure, content otherwise unchanged.
 
 **Clusters:**
 - *Kinship, IBD and clonality (complementary)*: GCTA, KING, VIVC, ngsRelate.
@@ -379,6 +435,14 @@ Clonality is not merely a nuisance: a genotype remains frozen without segregatio
 <!-- PROSE:SECTION:P09 -->
 Mixed-model GWAS, crop platforms, meta-analysis, genomic prediction, and genotype-environment association.
 <!-- /PROSE:SECTION:P09 -->
+
+![Genome-wide association analysis of Fv/Fm after heat treatment in grapevine germplasm: Manhattan plot and Q-Q plot (a), and a regional association plot on chromosome 4 (b).](figures/verified_20261224/G03_M018_grape_gwas_manhattan_qq_PMC13705109_fig3.png)
+
+*Genome-wide association analysis of Fv/Fm after heat treatment in grapevine germplasm: Manhattan plot and Q-Q plot (a), and a regional association plot on chromosome 4 (b).* Wu W, Sun L, Xu R et al. (2026). *International Journal of Molecular Sciences*, Fig. 3. [doi:10.3390/ijms27209214](https://doi.org/10.3390/ijms27209214) (PMC13705109). Licence: CC BY 4.0; converted from WebP to PNG, content unchanged.
+
+![Genomic selection in self-pollinated and cross-pollinated crop breeding, with training and breeding populations.](figures/verified_20261224/S08_genomicselection2020_fig2_gs_breeding_procedure.png)
+
+*Genomic selection in self-pollinated and cross-pollinated crop breeding, with training and breeding populations.* Xu Y et al. (2020). *Plant Communications* 1, Fig. 2. [doi:10.1016/j.xplc.2019.100005](https://doi.org/10.1016/j.xplc.2019.100005) (PMC7747995). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
 
 **Clusters:**
 - *GEA and landscape genomics (alternatives)*: BayPass, LFMM 2, dartR, wingen.
@@ -444,6 +508,14 @@ Annotate variant effects, polarise to derived alleles, and report genetic load b
 Pointers only: graph construction and the full tool list reside in vitis-pangenome. Long-read SV callers and the post-calling merge step are listed separately; this section is not a short-read SV catalogue.
 <!-- /PROSE:SECTION:P11 -->
 
+![Signals of deletions, insertions, inversions and tandem duplications in four classes of detection methods: read depth, read pairs, split reads and de novo assembly.](figures/verified_20261224/S18_commons_sv_detection_signatures.png)
+
+*Signals of deletions, insertions, inversions and tandem duplications in four classes of detection methods: read depth, read pairs, split reads and de novo assembly.* Lorenzo Tattini, Romina D'Aurizio and Alberto Magi, from *Frontiers in Bioengineering and Biotechnology* 2015, [doi:10.3389/fbioe.2015.00092](https://doi.org/10.3389/fbioe.2015.00092). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Signatures_of_SVs_in_various_detection_methods.jpg). Licence: CC BY 4.0; converted from JPG to PNG, content unchanged.
+
+![Layout of a graph pangenome study: building the graph, sources of missing heritability (incomplete LD, allelic and locus heterogeneity), and applications in genomic selection, marker-assisted selection and gene editing.](figures/verified_20261224/S13_pangenome2022_edfig1_graph_pangenome_breeding_layout.png)
+
+*Layout of a graph pangenome study: building the graph, sources of missing heritability (incomplete LD, allelic and locus heterogeneity), and applications in genomic selection, marker-assisted selection and gene editing.* Zhou Y et al. (2022). *Nature* 606, Extended Data Fig. 1. [doi:10.1038/s41586-022-04808-9](https://doi.org/10.1038/s41586-022-04808-9) (PMC9200638). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
 **Clusters:**
 - *SV merging across samples (in order, after calling)*: Jasmine.
 - *Long-read SV calling (alternatives)*: Sniffles2, cuteSV.
@@ -497,6 +569,10 @@ Coalescent and forward simulators, including clonal generations in SLiM. No offi
 Plotting tools used alongside the analyses above. Many method packages already generate their own figures.
 <!-- /PROSE:SECTION:P13 -->
 
+![Principal components (PC1, PC2, PC3) based on 272,962 genome-wide SNPs scored on 341 grapevine genotypes.](figures/verified_20261224/germplasm2023_fig8_pca.png)
+
+*Principal components (PC1, PC2, PC3) based on 272,962 genome-wide SNPs scored on 341 grapevine genotypes.* Kaya HB, Dilli Y, Oncu-Oner T et al. (2023). Exploring genetic diversity and population structure of a large grapevine (Vitis vinifera L.) germplasm collection in Türkiye. *Frontiers in Plant Science* 14, Fig. 8. [doi:10.3389/fpls.2023.1121811](https://doi.org/10.3389/fpls.2023.1121811). Licence: CC BY 4.0; reproduced unchanged.
+
 **Clusters:**
 - *Association and ancestry plots (complementary)*: CMplot, ggtree, pophelper.
 - *Maps and model drawings (complementary)*: demesdraw.
@@ -528,6 +604,10 @@ End-to-end workflows. The default analysis outline in this project remains the A
 <!-- PROSE:SECTION:P15 -->
 Public panels and sister repositories. This repository does not host unpublished genotypes.
 <!-- /PROSE:SECTION:P15 -->
+
+![A wild grapevine in the dunes of Capbreton, France, with unripe green fruit clusters.](figures/verified_20261224/P_vitis_sylvestris_capbreton_fruit.jpg)
+
+*A wild grapevine in the dunes of Capbreton, France, with unripe green fruit clusters.* Photo: Tangopaso, 2018. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AVigne_sauvage_dans_les_dunes_de_Capbreton_%28fruit%29.jpg). Licence: Public domain; reproduced unchanged.
 
 **Clusters:**
 - *Identity and living collections (complementary)*: grapeancestry.

@@ -6,6 +6,10 @@ The current vitis-popgen catalogue already lists tsinfer, tsdate, Relate, SINGER
 
 A 2024 review (Brandt et al., GBE, full text, doi:10.1093/gbe/evae005) is titled “The Promise of Inferring the Past Using the Ancestral Recombination Graph.” The abstract defines the ARG as “a structure that represents the history of coalescent and recombination events connecting a set of sequences,” and says “The full ARG can be represented as a set of genealogical trees at every locus in the genome, annotated with recombination events that change the topology of the trees between adjacent loci and the mutations that occurred along the branches of those trees.” Use that review for the general case. We do not copy unreplicated numerical benchmarks from it here.
 
+![From pedigree to local trees and the ancestral recombination graph.](../../figures/verified_20261224/G09_M029_arg_pedigree_local_trees_graph_PMC10834162_fig1.jpg)
+
+*From pedigree to local trees and the ancestral recombination graph.* Brandt DYC, Huber CD, Chiang CWK et al. (2024). *Genome Biology and Evolution* 16, Fig. 1. [doi:10.1093/gbe/evae005](https://doi.org/10.1093/gbe/evae005) (PMC10834162). Licence: CC BY 4.0; reproduced unchanged.
+
 The tskit README (https://github.com/tskit-dev/tskit, opened 2026-11-15 CST) says: “The succinct tree sequence (`tskit`) format is an efficient way of representing the genetic history - sometimes known as an Ancestral Recombination Graph or ARG - of a set of related DNA sequences.” The shorter “Population-scale Ancestral Recombination Graph (ARG) library” wording is the GitHub repository description, not that README sentence.
 
 ## Scalable inference: tsinfer and Relate
@@ -21,6 +25,10 @@ Speidel et al. (2019, full text, doi:10.1038/s41588-019-0484-x) described Relate
 > “We have developed a method, Relate, scaling to >10,000 sequences while simultaneously estimating branch lengths, mutational ages and variable historical population sizes, as well as allowing for data errors.”
 
 Applications in that paper are to 1000 Genomes Project haplotypes (26 human populations). That is not a grape analysis.
+
+![Tree sequences from an ancestral recombination graph and the IBD segments they encode.](../../figures/verified_20261224/G10_M029_arg_tree_sequence_ibd_PMC13591471_fig1.png)
+
+*Tree sequences from an ancestral recombination graph and the IBD segments they encode.* Wei Y, Sanaullah A, Zhi D, Zhang S (2026). *Human Population Genetics and Genomics*, Fig. 1. [doi:10.47248/hpgg2606030009](https://doi.org/10.47248/hpgg2606030009) (PMC13591471). Licence: CC BY 4.0; converted from WebP to PNG, content unchanged.
 
 ## Dating: tsdate, as used in Wohns et al. 2022
 

@@ -14,6 +14,14 @@ Lawson, Hellenthal, Myers and Falush (2012, full text, doi:10.1371/journal.pgen.
 
 A method that does local ancestry **on a pangenome graph**, as opposed to a linear reference, was not among the papers opened here and remains [待确认] as a grape recipe. RFMix stays in the existing catalogue; we did not re-fetch its original paper in the sources opened for these chapters.
 
+![Local ancestry along chromosomes shown as chromosome painting. The example uses dog data and illustrates the method.](../../figures/verified_20261224/G04_M033_local_ancestry_chromosome_painting_PMC13518915_fig6.png)
+
+*Local ancestry along chromosomes shown as chromosome painting. The example uses dog data and illustrates the method.* Hilmarsson H, Kumar AS, Barrabés M et al. (2026). *Nature Communications* 17, Fig. 6. [doi:10.1038/s41467-026-75391-0](https://doi.org/10.1038/s41467-026-75391-0) (PMC13518915). Licence: CC BY 4.0; converted from WebP to PNG, content unchanged.
+
+![Gnomix local-ancestry performance: accuracy and speed on whole-genome and array data for a 7-ancestry cohort compared with existing approaches, and base-model comparison.](../../figures/verified_20261224/gnomix2026_fig2_local_ancestry_benchmark.png)
+
+*Gnomix local-ancestry performance: accuracy and speed on whole-genome and array data for a 7-ancestry cohort compared with existing approaches, and base-model comparison.* Hilmarsson H, Kumar AS, Barrabés M et al. (2026). Scalable high resolution ancestry deconvolution for genomic data. *Nature Communications* 17, Fig. 2. [doi:10.1038/s41467-026-75391-0](https://doi.org/10.1038/s41467-026-75391-0). Licence: CC BY 4.0; reproduced unchanged.
+
 ## Spatial structure: FEEMS (and EEMS as described there)
 
 Marcus, Ha, Barber and Novembre (2021, full text, doi:10.7554/eLife.61927) described FEEMS. The abstract says:

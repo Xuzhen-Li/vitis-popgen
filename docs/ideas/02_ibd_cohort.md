@@ -10,11 +10,19 @@ Zhou, Browning and Browning (2020, abstract; the AJHG PMC XML does not include t
 
 The method requires **phased** genotype data and a cM genetic map. The GitHub README (https://github.com/browning-lab/hap-ibd) says the program “detects identity-by-descent (IBD) segments and homozygosity-by-descent (HBD) segments in phased genotype data” and “can analyze data sets with hundreds of thousands of samples.” Required parameters include `gt=` (phased genotypes, no missing alleles) and `map=` (PLINK format, cM). The README’s example maps are human HapMap GRCh36/37/38. Those speed and accuracy comparisons, and the 2–4 cM claim, are on UK Biobank and simulations, not on Vitis.
 
+![KIN evaluation of IBD estimation at different sequencing coverages, shown by relatedness case (error bars: 1 SD).](../../figures/verified_20261224/kin2023_fig4_ibd_accuracy_by_coverage.png)
+
+*KIN evaluation of IBD estimation at different sequencing coverages, shown by relatedness case (error bars: 1 SD).* Popli D, Peyrégne S, Peter BM (2023). KIN: a method to infer relatedness from low-coverage ancient DNA. *Genome Biology* 24, Fig. 4. [doi:10.1186/s13059-023-02847-7](https://doi.org/10.1186/s13059-023-02847-7). Licence: CC BY 4.0; reproduced unchanged.
+
 ## Other IBD software opened here
 
 RaPID2 (Tang et al. 2026, full text, doi:10.1093/bioadv/vbag078) is titled “RaPID2: a parallel scalable framework for identity-by-descent segment detection via parallel PBWT.”
 
 The 2026 update of RZooRoH (Forneris et al. 2026, full text, doi:10.1111/1755-0998.70186) is titled “Updating the RZooRoH Package for the Analysis of Inbreeding, Identity-By-Descent and Relatedness From Genomic Data.” Use that paper for the package’s current IBD/inbreeding functions; do not treat it as a grape analysis.
+
+![BADGER benchmark: confusion matrices and 1−UOC performance of five ancient DNA relatedness methods across increasing sequencing depth.](../../figures/verified_20261224/badger2026_fig3_relatedness_benchmark_depth.png)
+
+*BADGER benchmark: confusion matrices and 1−UOC performance of five ancient DNA relatedness methods across increasing sequencing depth.* Lefeuvre M, Marsolier J, Bon C et al. (2026). Evaluating the performance of ancient DNA genetic relatedness estimation methods using high-fidelity pedigree simulations. *Genome Biology* 27, Fig. 3. [doi:10.1186/s13059-026-04016-y](https://doi.org/10.1186/s13059-026-04016-y). Licence: CC BY 4.0; reproduced unchanged.
 
 
 ## Assumptions before applying to Vitis

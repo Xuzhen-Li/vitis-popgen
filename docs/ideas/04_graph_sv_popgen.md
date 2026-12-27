@@ -10,11 +10,19 @@ Sirén et al. (2021, full text, doi:10.1126/science.abg8871) is titled “Pangen
 
 These two papers are human/pangenome-method studies. They justify using graph genotyping in a cohort; they are not Vitis results.
 
+![Layout of a graph pangenome study: building the graph, sources of missing heritability (incomplete LD, allelic and locus heterogeneity), and applications in genomic selection, marker-assisted selection and gene editing.](../../figures/verified_20261224/S13_pangenome2022_edfig1_graph_pangenome_breeding_layout.png)
+
+*Layout of a graph pangenome study: building the graph, sources of missing heritability (incomplete LD, allelic and locus heterogeneity), and applications in genomic selection, marker-assisted selection and gene editing.* Zhou Y et al. (2022). *Nature* 606, Extended Data Fig. 1. [doi:10.1038/s41586-022-04808-9](https://doi.org/10.1038/s41586-022-04808-9) (PMC9200638). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
 ## A grape graph and SV map: Liu et al. 2024 and Guo et al. 2025
 
 Liu et al. (2024, full text, doi:10.1038/s41588-024-01967-5) “constructs a graph-based pangenome reference (Grapepan v.1.0) from 18 newly generated phased telomere-to-telomere assemblies and 11 published assemblies. Using Grapepan v.1.0, we build a variation map with 9,105,787 short variations and 236,449 structural variations (SVs).” In the results they wrote: “On average, 88.6% of the SVs overlapped TEs, whereas 30.9% intersected gene structures (Supplementary Fig. 7c,d).” They also wrote: “The estimated heritability improves by 22.78% on average when including SVs.” Those two numbers are results of this study, not general laws.
 
 Guo et al. (2025, abstract only, doi:10.1038/s41588-025-02111-7) “assembled and annotated haplotype-resolved genomes of 72 global Vitis accessions including 25 wild and 47 cultivated grapevines, among which genomes for 60 grapevines are newly released.” The abstract further says European cultivars “have a smaller repertoire of resistance genes in the NLR family” and that the authors “identified over 63 SVs and their relevant genes significantly associated with DM resistance.” That is a super-pangenome and resistance result, not a cohort SV frequency pipeline.
+
+![Signals of deletions, insertions, inversions and tandem duplications in four classes of detection methods: read depth, read pairs, split reads and de novo assembly.](../../figures/verified_20261224/S18_commons_sv_detection_signatures.png)
+
+*Signals of deletions, insertions, inversions and tandem duplications in four classes of detection methods: read depth, read pairs, split reads and de novo assembly.* Lorenzo Tattini, Romina D'Aurizio and Alberto Magi, from *Frontiers in Bioengineering and Biotechnology* 2015, [doi:10.3389/fbioe.2015.00092](https://doi.org/10.3389/fbioe.2015.00092). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Signatures_of_SVs_in_various_detection_methods.jpg). Licence: CC BY 4.0; converted from JPG to PNG, content unchanged.
 
 ## Claim–source table
 
