@@ -16,6 +16,14 @@ Freitas et al. (2021, full text, doi:10.1126/sciadv.abi8584) support “a centra
 
 These abstracts disagree on one versus two domestication events. This repository does not adjudicate that disagreement.
 
+![Four models of grapevine domestication: single origin, multiple origins, introgression from cultivated into wild vines, and introgression from wild into cultivated vines.](../../figures/verified_20261224/S03_domestication2021_fig2_domestication_models.png)
+
+*Four models of grapevine domestication: single origin, multiple origins, introgression from cultivated into wild vines, and introgression from wild into cultivated vines.* Grassi F, De Lorenzis G, You FM (2021). *International Journal of Molecular Sciences* 22, Fig. 2. [doi:10.3390/ijms22094518](https://doi.org/10.3390/ijms22094518) (PMC8123694). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
+![Evolutionary model of sex determination in grapevine: from a hermaphrodite ancestor to dioecy in wild vines, and back to hermaphrodite flowers in cultivated grapevine.](../../figures/verified_20261224/S04_sex2020_fig6_grapevine_sex_determination_model.png)
+
+*Evolutionary model of sex determination in grapevine: from a hermaphrodite ancestor to dioecy in wild vines, and back to hermaphrodite flowers in cultivated grapevine.* Massonnet M, Cochetel N, Minio A et al., Cantù D (2020). *Nature Communications* 11, Fig. 6. [doi:10.1038/s41467-020-16700-z](https://doi.org/10.1038/s41467-020-16700-z) (PMC7283251). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
 ## Dates, load, and earlier panels
 
 Zhou et al. (2017, full text, doi:10.1073/pnas.1709257114) “estimated that our wild and cultivated grape samples diverged ∼22,000 years ago and that the cultivated lineage experienced a steady decline in population size (Ne) thereafter.” That ∼22 kya figure is from MSMC cross-coalescence between sylvestris and wine or table grapes (Fig. 2B), converted with g = 3 y and μ = 2.5 × 10⁻⁹ mutations per nucleotide per year. The n = 4 runs in the same paper are the vinifera Ne analyses (Fig. 2A: “two separate runs of four individuals”). The sample set for the cross-coalescence is [待确认] (SI Appendix Table S1 was not opened). The same paper’s SMC++ analyses gave “an estimated divergence time (∼30 kya) that greatly predates domestication,” and an “∼2.6-kya divergence of wine and table grapes.” The Significance statement also writes of a “22,000-y population decline prior to domestication.” The authors note that “demographic calculations assume a mutation rate and a generation time that may be incorrect.” Their load result is quoted in docs/ideas/05_pgs_and_load.md.
@@ -24,6 +32,10 @@ These calendar dates, Dong’s “about 11,000 years ago,” and the Armenia 202
 
 Liang et al. (2019, full text, doi:10.1038/s41467-019-09135-8) reported whole-genome variation of 472 *Vitis* accessions covering “48 out of 60 extant Vitis species” and “a recent dramatic expansion and contraction of effective population size in the domesticated grapevines,” with “cultivars from the pan-Black Sea region” having “a unique demographic history.”
 
+![Demographic inference and detection of introgression in grapevine: FST and π, IBD within and between groups, best-fitting fastsimcoal model, fd distributions and GO enrichment.](../../figures/verified_20261224/introgression2023_fig2_demography_fst_pi.png)
+
+*Demographic inference and detection of introgression in grapevine: FST and π, IBD within and between groups, best-fitting fastsimcoal model, fd distributions and GO enrichment.* Xiao H, Liu Z, Wang N et al. (2023). Adaptive and maladaptive introgression in grapevine domestication. *PNAS* 120, Fig. 2. [doi:10.1073/pnas.2222041120](https://doi.org/10.1073/pnas.2222041120). Licence: CC BY 4.0; the figure cropped from the rendered article page, content unchanged.
+
 ## Pangenomes and 2026 panels
 
 Liu 2024 and Guo 2025 are summarised, with quotes, in docs/ideas/04_graph_sv_popgen.md.
@@ -31,6 +43,14 @@ Liu 2024 and Guo 2025 are summarised, with quotes, in docs/ideas/04_graph_sv_pop
 Wang et al. (2026, PNAS, full text, doi:10.1073/pnas.2607754123) “analyzed whole-genome resequencing data from 639 accessions representing 48 Vitis species,” performed population-genetic analyses for 19 species, and “uncovered widespread evidence of introgression, comprising ~14% of the average Vitis genome.” Introgression “was associated with the geographic distribution between species, and highly admixed individuals were more frequently found near ecological niche margins.”
 
 Nikoghosyan et al. (2026, full text, doi:10.1186/s12870-026-08287-2) re-analysed whole-genome data of 164 Armenian cultivated and wild accessions from a previous worldwide collection. “Population structure analysis revealed a clear genetic separation between wild and cultivated groups and three distinct ancestral components within the cultivated gene pool, reflecting a west-to-east geographical gradient in Armenia.” The same abstract says “wild and cultivated lineages began to separate ~18.5k years ago, with divergence intensifying ~4k years ago under human cultivation.” Those dates are this study’s estimates, not a replacement for Dong or Zhou.
+
+![Genetic and methylation variation reconstruct clonal propagation history in Pinot noir: tanglegrams of somatic-SNP and CHG/CG methylation-polymorphism clustering trees, with distance heatmaps.](../../figures/verified_20261224/pinotnoir2026_fig6_clonal_history_tanglegram.png)
+
+*Genetic and methylation variation reconstruct clonal propagation history in Pinot noir: tanglegrams of somatic-SNP and CHG/CG methylation-polymorphism clustering trees, with distance heatmaps.* Callipo P, Robinson H, Schmidt M et al. (2026). A dual genome-methylome map of clonal evolution in grapevine. *Genome Biology* 27, Fig. 6. [doi:10.1186/s13059-026-04184-x](https://doi.org/10.1186/s13059-026-04184-x). Licence: CC BY 4.0; reproduced unchanged.
+
+![An old vine of the rare wild grape (Vitis vinifera subsp. sylvestris) in the Ketscher Rheininsel nature reserve, Germany.](../../figures/verified_20261224/P_vitis_sylvestris_wild_grape_cc0.jpg)
+
+*An old vine of the rare wild grape (Vitis vinifera subsp. sylvestris) in the Ketscher Rheininsel nature reserve, Germany.* Photo: AnRo0002, 2014. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A20140606Vitis_vinifera_subsp._sylvestris05.jpg). Licence: CC0; reproduced unchanged.
 
 ## Claim–source table
 

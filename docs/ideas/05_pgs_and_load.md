@@ -12,6 +12,10 @@ Both papers are about human clinical or human trait scores. They are included as
 
 Two further statistical cautions from the 2026 paper (full text, PMC12835231) are kept as method warnings, not as grape results: “R 2 can be arbitrarily low even when the model fitted to the data is correct. It also cannot be compared across transformations of the data.” And “Lower heterozygosity in PGS markers impacts the genetic variance a polygenic score can capture.” A grape-specific training/validation split should be by cultivar or clone, not by plant or ramet, otherwise accuracy can leak and be overestimated; that split rule is statistical reasoning and is [待确认] (no grape PGS paper was opened for it).
 
+![Genomic selection in self-pollinated and cross-pollinated crop breeding, with training and breeding populations.](../../figures/verified_20261224/S08_genomicselection2020_fig2_gs_breeding_procedure.png)
+
+*Genomic selection in self-pollinated and cross-pollinated crop breeding, with training and breeding populations.* Xu Y et al. (2020). *Plant Communications* 1, Fig. 2. [doi:10.1016/j.xplc.2019.100005](https://doi.org/10.1016/j.xplc.2019.100005) (PMC7747995). Licence: CC BY 4.0; cropped from the published figure, content otherwise unchanged.
+
 ## Mutation load in grape, and two non-grape plant papers
 
 Zhou, Massonnet, Sanjak, Cantu and Gaut (2017, full text, doi:10.1073/pnas.1709257114), already listed in the catalogue, wrote in the abstract:

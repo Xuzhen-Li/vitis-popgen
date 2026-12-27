@@ -8,6 +8,14 @@
 
 不包含未发表的基因型、私有坐标或样本级矩阵。
 
+![德国 Ketscher Rheininsel 自然保护区里罕见的野生葡萄（Vitis vinifera subsp. sylvestris）老藤。](figures/verified_20261224/P_vitis_sylvestris_wild_grape_cc0.jpg)
+
+*德国 Ketscher Rheininsel 自然保护区里罕见的野生葡萄（Vitis vinifera subsp. sylvestris）老藤。* 图片：AnRo0002，2014 年。[Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A20140606Vitis_vinifera_subsp._sylvestris05.jpg)。许可：CC0；原样转载，未改动。
+
+![山葡萄（Vitis amurensis）成熟的深蓝色果穗和叶片。](figures/verified_20261224/P_vitis_amurensis_ripe_grapes.jpg)
+
+*山葡萄（Vitis amurensis）成熟的深蓝色果穗和叶片。* 图片：Steffen Bauer SaatPilot。[Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AVitis_amurensis_%28Amur_grape%29%2C_ripe_dark_blue_grapes_%28SaatPilot%29.jpg)。许可：CC BY 4.0；原样转载，未改动。
+
 ## 本仓库不包含
 
 - 167K 从 FASTQ 到祖源的产品：[grapeancestry](https://github.com/Xuzhen-Li/grapeancestry)
@@ -50,6 +58,10 @@
 <!-- PROSE:SECTION:P01 -->
 面向公开重测序数据的变异检测、质控、身份核对、定相和基因型填充。下游分析前需先检出克隆和重复样本，一级亲缘则需另行处理（见流程页）。
 <!-- /PROSE:SECTION:P01 -->
+
+![葡萄重测序数据变异检出流程的比较。](figures/verified_20261224/G15_M002_grape_variant_calling_workflows_PMC7467000_fig1.jpg)
+
+*葡萄重测序数据变异检出流程的比较。* Kim MS, Hur YY, Kim JH, Jeong SC（2020），*G3: Genes, Genomes, Genetics* 10，Fig. 1。[doi:10.1534/g3.120.401521](https://doi.org/10.1534/g3.120.401521)（PMC7467000）。许可：CC BY 4.0；原样转载，未改动。
 
 **分组：**
 - *Joint genotyping (alternatives)*：GLnexus。
@@ -123,6 +135,14 @@
 全局祖源、PCA、局部祖源和空间结构。每个克隆或重复组仅保留一个样本；一级亲缘需根据具体分析采取相应处理（使用无亲缘子集后投影，或做敏感性分析），不可当作同一基因型剔除。
 <!-- /PROSE:SECTION:P02 -->
 
+![341 份葡萄基因型在 K = 9 时的 ADMIXTURE 群体归属条形图。](figures/verified_20261224/germplasm2023_fig6_admixture_barplot.png)
+
+*341 份葡萄基因型在 K = 9 时的 ADMIXTURE 群体归属条形图。* Kaya HB, Dilli Y, Oncu-Oner T 等（2023），*Frontiers in Plant Science* 14，Fig. 6。[doi:10.3389/fpls.2023.1121811](https://doi.org/10.3389/fpls.2023.1121811)。许可：CC BY 4.0；原样转载，未改动。
+
+![基于 341 份葡萄基因型的 272,962 个全基因组 SNP 得到的主成分（PC1、PC2、PC3）。](figures/verified_20261224/germplasm2023_fig8_pca.png)
+
+*基于 341 份葡萄基因型的 272,962 个全基因组 SNP 得到的主成分（PC1、PC2、PC3）。* Kaya HB, Dilli Y, Oncu-Oner T 等（2023），*Frontiers in Plant Science* 14，Fig. 8。[doi:10.3389/fpls.2023.1121811](https://doi.org/10.3389/fpls.2023.1121811)。许可：CC BY 4.0；原样转载，未改动。
+
 **分组：**
 - *Chromosome painting and local ancestry (in order)*：Loter, RFMix, fineSTRUCTURE / ChromoPainter。
 - *Global ancestry (alternatives)*：ADMIXTURE, fastSTRUCTURE, sNMF (LEA)。
@@ -167,6 +187,10 @@
 基于 LD 修剪后 SNP 或基因树构建系统发育树和网络。相互冲突的演化历史应通过网络呈现，而非仅依赖单一树形结构。质体单倍型可补充母系证据（见 grapevine-plastid），但在葡萄属内的分辨率较低。
 <!-- /PROSE:SECTION:P03 -->
 
+![北美葡萄属物种之间的系统发育历史、渗入信号与基因流的地理相关因素：带 BEAST2 节点年龄的 SVDquartets 系统树和两两 D 统计量。](figures/verified_20261224/navitis2026_fig2_phylogeny_introgression.png)
+
+*北美葡萄属物种之间的系统发育历史、渗入信号与基因流的地理相关因素：带 BEAST2 节点年龄的 SVDquartets 系统树和两两 D 统计量。* Wang Y, Fiscus CJ, Landis JB 等（2026），*PNAS* 123，Fig. 2。[doi:10.1073/pnas.2607754123](https://doi.org/10.1073/pnas.2607754123)。许可：CC BY 4.0；原样转载，未改动。
+
 **分组：**
 - *Bayesian or dated trees (alternatives)*：BEAST 2。
 - *Fast trees (alternatives)*：FastTree。
@@ -206,6 +230,10 @@
 <!-- PROSE:SECTION:P04 -->
 ARG、SMC、SFS 和近期有效种群大小（Ne）估算。克隆和重复样本必须每组仅保留一个。一级亲缘会扭曲近期 Ne 和 LD 估算，进行此类分析时需将其剔除或纳入模型。杂交起源品种在 PSMC 和 MSMC 分析中可能产生虚假的古老 Ne 峰。将结果换算为年份时，必须明确给出世代时间假设（即两次有性世代之间的时间间隔）。对于 ARG 和 SMC 方法，品种的样本时间应设定为其有性起源时间，而非 DNA 提取年份。由于多数品种的起源年代未知，应作为带不确定性的参数，或做敏感性分析，不能设为已知常数。克隆繁殖期间积累的体细胞突变对 SMC 影响甚微，但在 ARG 末端分支上可能表现为极少数过长的分支。
 <!-- /PROSE:SECTION:P04 -->
+
+![葡萄的历史人口学推断与渗入检测：FST 与 π、群体内和群体间的 IBD、最优 fastsimcoal 模型、fd 分布与 GO 富集。](figures/verified_20261224/introgression2023_fig2_demography_fst_pi.png)
+
+*葡萄的历史人口学推断与渗入检测：FST 与 π、群体内和群体间的 IBD、最优 fastsimcoal 模型、fd 分布与 GO 富集。* Xiao H, Liu Z, Wang N 等（2023），*PNAS* 120，Fig. 2。[doi:10.1073/pnas.2222041120](https://doi.org/10.1073/pnas.2222041120)。许可：CC BY 4.0；从渲染的文章页面裁出图本身，内容未改动。
 
 **分组：**
 - *ARG methods alternative to the tsinfer/tsdate pair (alternatives)*：Relate, SINGER。
@@ -254,6 +282,10 @@ ARG、SMC、SFS 和近期有效种群大小（Ne）估算。克隆和重复样�
 窗口多样性、单倍型与 CLR 扫描，以及考虑群体结构的离群点扫描。葡萄驯化通常表现为选出单株实生苗后进行克隆繁殖——这属于单次抽样事件，而非经典的多代连续硬清扫；因此硬清扫信号未必出现，软清扫或来自 *sylvestris* 的基因流可能更为常见。驯化瓶颈与杂交起源均易产生假阳性，因此零假设需采用符合葡萄演化历史的模拟数据（diploS/HIC 中已提及这一点）。XP-CLR 和 FST 离群位点反映的是野生群与栽培群之间的分化，本身不能直接等同于选择信号。进行群体对比前需先去除克隆样本，一级亲缘则按流程规定处理。
 <!-- /PROSE:SECTION:P05 -->
 
+![沿葡萄基因组的 XP-CLR 选择扫描，以类似曼哈顿图的形式展示。](figures/verified_20261224/G14_M008_grape_xpclr_selection_scan_PMC7467000_fig5.jpg)
+
+*沿葡萄基因组的 XP-CLR 选择扫描，以类似曼哈顿图的形式展示。* Kim MS, Hur YY, Kim JH, Jeong SC（2020），*G3: Genes, Genomes, Genetics* 10，Fig. 5。[doi:10.1534/g3.120.401521](https://doi.org/10.1534/g3.120.401521)（PMC7467000）。许可：CC BY 4.0；原样转载，未改动。
+
 **分组：**
 - *Diversity and differentiation windows (complementary)*：pixy, scikit-allel。
 - *Environment and structure-aware outliers (alternatives)*：BayPass, BayeScan, LFMM 2, OutFLANK, pcadapt。
@@ -293,6 +325,14 @@ ARG、SMC、SFS 和近期有效种群大小（Ne）估算。克隆和重复样�
 f 统计量、混合图和杂交检验，与 TreeMix 和局部祖源分析互为补充。D 统计量不等于 0 也可能源于祖先群体结构，未必代表基因流。f3 为负才是混合的证据；但 f3 非负并不能排除混合，因为目标群体自身的遗传漂变会掩盖信号。在检验混合之前，应先依据地理分布或利用类型定义群体，切勿根据待检验的混合信号来划分群体。当以伪单倍体古样本作为 f3 的目标群体时，杂合度项需另行处理。
 <!-- /PROSE:SECTION:P06 -->
 
+![ABBA–BABA（D 统计量）背后的群体谱系与一次渗入事件。](figures/verified_20261224/S12_dstat2015_fig1a_abba_baba_genealogy.png)
+
+*ABBA–BABA（D 统计量）背后的群体谱系与一次渗入事件。* Martin SH, Davey JW, Jiggins CD（2015），*Molecular Biology and Evolution* 32，Fig. 1A。[doi:10.1093/molbev/msu269](https://doi.org/10.1093/molbev/msu269)（PMC4271521）。许可：CC BY 4.0；从已发表原图裁出，其余内容未改动。
+
+![葡萄各群体之间的关系及其杂合度：(A) 系统发育树与祖源混合分析（K = 6）；(B) 主成分分析；(C) 五个群体的杂合度；(D) 不同繁殖方式下的正向模拟。](figures/verified_20261224/introgression2023_fig1_phylogeny_admixture.png)
+
+*葡萄各群体之间的关系及其杂合度：(A) 系统发育树与祖源混合分析（K = 6）；(B) 主成分分析；(C) 五个群体的杂合度；(D) 不同繁殖方式下的正向模拟。* Xiao H, Liu Z, Wang N 等（2023），*PNAS* 120，Fig. 1。[doi:10.1073/pnas.2222041120](https://doi.org/10.1073/pnas.2222041120)。许可：CC BY 4.0；从渲染的文章页面裁出图本身，内容未改动。
+
 **分组：**
 - *Admixture date and painting (complementary)*：TreeMix。
 - *Hybrid detection (alternatives)*：HyDe。
@@ -328,6 +368,10 @@ f 统计量、混合图和杂交检验，与 TreeMix 和局部祖源分析互为
 优先使用插值到工作参考基因组上的已发表葡萄连锁图。基于 LD 推断的遗传图仅作为 ARG 输入，不用于 SHAPEIT5 定相（AM26）。克隆繁殖本身不会改变 LD；真正导致估计偏倚的因素包括重复样本、亲缘关系、近交（有效重组率约为 r(1 − F)）以及群体混合。使用 est-sfs 进行等位基因极化归于第 10 节，因为它是遗传负荷、DFE 和 ARG 分析的前置步骤，而非连锁分析方法。
 <!-- /PROSE:SECTION:P07 -->
 
+![家系内的连锁，以及群体内连锁不平衡随世代的衰减。](figures/verified_20261224/S16_commons_linkage_and_LD_decay.png)
+
+*家系内的连锁，以及群体内连锁不平衡随世代的衰减。* William S. Bush 与 Jason H. Moore，出自 *PLOS Computational Biology* 2012，[doi:10.1371/journal.pcbi.1002822](https://doi.org/10.1371/journal.pcbi.1002822)。[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Linkage_and_Linkage_Disequilibrium.png)。许可：CC BY 3.0；原样转载，未改动。
+
 **分组：**
 - *LD decay and blocks (complementary)*：LDBlockShow, PopLDdecay。
 - *LD-based recombination maps (alternatives, ARG input only)*：LDhelmet, ReLERNN, pyrho。
@@ -347,6 +391,18 @@ f 统计量、混合图和杂交检验，与 TreeMix 和局部祖源分析互为
 <!-- PROSE:SECTION:P08 -->
 无性系并不仅仅是分析中的干扰项：基因型被冻结，不发生分离和重组，体细胞变异随时间逐步积累，嵌合体还可以在不同细胞层（L1/L2）中分层。ROH 长度的含义仍然成立：长 ROH 源于近期的近亲交配或自交（两性花品种可自交，PN40024 即为自交系），短 ROH 则反映古老的群体瓶颈。克隆繁殖本身不会产生 ROH。身份核对的结果会传递至后续每一节；克隆和一级亲缘的处理方式不同。
 <!-- /PROSE:SECTION:P08 -->
+
+![葡萄的无性系谱系：体细胞变异在多代无性繁殖中积累，形成不同的无性系谱系。](figures/verified_20261224/S01_clonal2025_fig1_clonal_propagation_lineages.png)
+
+*葡萄的无性系谱系：体细胞变异在多代无性繁殖中积累，形成不同的无性系谱系。* Callipo P 等（2025），*Theoretical and Applied Genetics*，Fig. 1。[doi:10.1007/s00122-025-04986-w](https://doi.org/10.1007/s00122-025-04986-w)（PMC12321930）。许可：CC BY 4.0；从已发表原图裁出，其余内容未改动。
+
+![葡萄无性系选育流程：老葡萄园探索、鉴定、卫生检测、多年多点评价与登记。](figures/verified_20261224/S02_clonal2025_fig2_clonal_selection_pipeline.png)
+
+*葡萄无性系选育流程：老葡萄园探索、鉴定、卫生检测、多年多点评价与登记。* Callipo P 等（2025），*Theoretical and Applied Genetics*，Fig. 2。[doi:10.1007/s00122-025-04986-w](https://doi.org/10.1007/s00122-025-04986-w)（PMC12321930）。许可：CC BY 4.0；从已发表原图裁出，其余内容未改动。
+
+![茎尖分生组织的 L1、L2、L3 细胞层与周缘嵌合体，是无性繁殖葡萄中分层体细胞突变的基础。](figures/verified_20261224/S07_chimera2013_fig1_periclinal_meristem_layers.png)
+
+*茎尖分生组织的 L1、L2、L3 细胞层与周缘嵌合体，是无性繁殖葡萄中分层体细胞突变的基础。* Filippis I 等（2013），*The Plant Journal*，Fig. 1。[doi:10.1111/tpj.12250](https://doi.org/10.1111/tpj.12250)（PMC4223383）。许可：CC BY (licence statement gives no version number)；从已发表原图裁出，其余内容未改动。
 
 **分组：**
 - *Kinship, IBD and clonality (complementary)*：GCTA, KING, VIVC, ngsRelate。
@@ -379,6 +435,14 @@ f 统计量、混合图和杂交检验，与 TreeMix 和局部祖源分析互为
 <!-- PROSE:SECTION:P09 -->
 混合模型 GWAS、作物平台、荟萃分析、基因组预测及基因型-环境关联分析。
 <!-- /PROSE:SECTION:P09 -->
+
+![葡萄种质热处理后 Fv/Fm 的全基因组关联分析：曼哈顿图与 QQ 图 (a)，以及 4 号染色体的局部关联图 (b)。](figures/verified_20261224/G03_M018_grape_gwas_manhattan_qq_PMC13705109_fig3.png)
+
+*葡萄种质热处理后 Fv/Fm 的全基因组关联分析：曼哈顿图与 QQ 图 (a)，以及 4 号染色体的局部关联图 (b)。* Wu W, Sun L, Xu R 等（2026），*International Journal of Molecular Sciences*，Fig. 3。[doi:10.3390/ijms27209214](https://doi.org/10.3390/ijms27209214)（PMC13705109）。许可：CC BY 4.0；由 WebP 转为 PNG，内容未改动。
+
+![自花授粉与异花授粉作物育种中的基因组选择，包括训练群体与育种群体。](figures/verified_20261224/S08_genomicselection2020_fig2_gs_breeding_procedure.png)
+
+*自花授粉与异花授粉作物育种中的基因组选择，包括训练群体与育种群体。* Xu Y 等（2020），*Plant Communications* 1，Fig. 2。[doi:10.1016/j.xplc.2019.100005](https://doi.org/10.1016/j.xplc.2019.100005)（PMC7747995）。许可：CC BY 4.0；从已发表原图裁出，其余内容未改动。
 
 **分组：**
 - *GEA and landscape genomics (alternatives)*：BayPass, LFMM 2, dartR, wingen。
@@ -444,6 +508,14 @@ f 统计量、混合图和杂交检验，与 TreeMix 和局部祖源分析互为
 这里只放指针：图的构建和完整工具名单在 vitis-pangenome。长读长结构变异检测工具与检测后的合并步骤分开列出；本节不包含短读长结构变异目录。
 <!-- /PROSE:SECTION:P11 -->
 
+![缺失、插入、倒位和串联重复在四类检测方法中的信号：读段深度、读段对、断裂读段与从头组装。](figures/verified_20261224/S18_commons_sv_detection_signatures.png)
+
+*缺失、插入、倒位和串联重复在四类检测方法中的信号：读段深度、读段对、断裂读段与从头组装。* Lorenzo Tattini、Romina D'Aurizio 与 Alberto Magi，出自 *Frontiers in Bioengineering and Biotechnology* 2015，[doi:10.3389/fbioe.2015.00092](https://doi.org/10.3389/fbioe.2015.00092)。[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Signatures_of_SVs_in_various_detection_methods.jpg)。许可：CC BY 4.0；由 JPG 转为 PNG，内容未改动。
+
+![图泛基因组研究的布局：构建泛基因组图、缺失遗传力的来源（不完全 LD、等位基因异质性与位点异质性），以及在基因组选择、标记辅助选择和基因编辑中的应用。](figures/verified_20261224/S13_pangenome2022_edfig1_graph_pangenome_breeding_layout.png)
+
+*图泛基因组研究的布局：构建泛基因组图、缺失遗传力的来源（不完全 LD、等位基因异质性与位点异质性），以及在基因组选择、标记辅助选择和基因编辑中的应用。* Zhou Y 等（2022），*Nature* 606，Extended Data Fig. 1。[doi:10.1038/s41586-022-04808-9](https://doi.org/10.1038/s41586-022-04808-9)（PMC9200638）。许可：CC BY 4.0；从已发表原图裁出，其余内容未改动。
+
 **分组：**
 - *SV merging across samples (in order, after calling)*：Jasmine。
 - *Long-read SV calling (alternatives)*：Sniffles2, cuteSV。
@@ -497,6 +569,10 @@ f 统计量、混合图和杂交检验，与 TreeMix 和局部祖源分析互为
 与上述分析配套的绘图工具。许多分析软件包本身已内置绘图功能。
 <!-- /PROSE:SECTION:P13 -->
 
+![基于 341 份葡萄基因型的 272,962 个全基因组 SNP 得到的主成分（PC1、PC2、PC3）。](figures/verified_20261224/germplasm2023_fig8_pca.png)
+
+*基于 341 份葡萄基因型的 272,962 个全基因组 SNP 得到的主成分（PC1、PC2、PC3）。* Kaya HB, Dilli Y, Oncu-Oner T 等（2023），*Frontiers in Plant Science* 14，Fig. 8。[doi:10.3389/fpls.2023.1121811](https://doi.org/10.3389/fpls.2023.1121811)。许可：CC BY 4.0；原样转载，未改动。
+
 **分组：**
 - *Association and ancestry plots (complementary)*：CMplot, ggtree, pophelper。
 - *Maps and model drawings (complementary)*：demesdraw。
@@ -528,6 +604,10 @@ f 统计量、混合图和杂交检验，与 TreeMix 和局部祖源分析互为
 <!-- PROSE:SECTION:P15 -->
 公开面板与姐妹仓库。本仓库不存放未发表的基因型。
 <!-- /PROSE:SECTION:P15 -->
+
+![法国 Capbreton 沙丘中的野生葡萄藤，挂着未成熟的绿色果穗。](figures/verified_20261224/P_vitis_sylvestris_capbreton_fruit.jpg)
+
+*法国 Capbreton 沙丘中的野生葡萄藤，挂着未成熟的绿色果穗。* 图片：Tangopaso，2018 年。[Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AVigne_sauvage_dans_les_dunes_de_Capbreton_%28fruit%29.jpg)。许可：Public domain；原样转载，未改动。
 
 **分组：**
 - *Identity and living collections (complementary)*：grapeancestry。
